@@ -1,48 +1,87 @@
-##Introduction
-- LLD interview guage you for the following basics
-    - Whether you can place the data and behaviour together
-    - Hide unsafe state
-    - Expose small abstractions
-    - Extend behaviour without editing every caller
-- LLD interviews expect you to do the following after you have mastered basics
-    - Design Patterns
-    - Clean Coding principles
-    - UML diagrams
-    - System-Specific classes
+## Abstraction
 
-- In an LLD interview, the four pillars of the LLD round are not just theory trivia, they should drive how you approach the problem.
-    - 
-For Amazon, Microsoft, Google, and Adobe style LLD rounds, the four pillars are not theory trivia. They are how you turn requirements into clean Java classes: encapsulation protects invariants, abstraction defines stable contracts, inheritance models true is-a relationships, and polymorphism lets callers depend on behavior rather than concrete types.
+- Abstraction means exposing the behaviour callers need.
+- Abstraction hides how something is done and keeps what callers depend on small.
+- In Java, you usually express abstraction 
+    - With an interface
+    - An abstract class
+    - A public API on a concrete class.
 
-Learning Objectives
-Explain encapsulation, abstraction, inheritance, and polymorphism with Java examples.
+## With an interface
+```java
+public interface PaymentMethod {
+    PaymentReceipt pay(Money amount);
+}
 
-Choose inheritance or composition based on is-a versus has-a relationships.
+public final class CreditCardPayment implements PaymentMethod {
+    @Override
+    public PaymentReceipt pay(Money amount) {
+        return new PaymentReceipt("credit_card", amount);
+    }
+}
 
-Use access modifiers to protect invariants without overexposing implementation details.
+public final class DebitCardPayment implements PaymentMethod {
+    @Override
+    public PaymentReceipt pay(Money amount) {
+        return new PaymentReceipt("debit_card", amount);
+    }
+}
 
-Compare abstract classes and interfaces in interview-grade class design.
+public final class CheckoutService {
+    public PaymentReceipt checkout(Cart cart, PaymentMethod paymentMethod) {
+        return paymentMethod.pay(cart.total());
+    }
+}
+```
+or
+```java
+interface PaymentProcessor {
+    void pay(double amount);
+}
 
-Distinguish compile-time polymorphism through overloading from runtime polymorphism through overriding.
+class StripePayment implements PaymentProcessor {
+    public void pay(double amount) {
+        System.out.println("Charging using Stripe");
+    }
+}
 
-Map OOP pillars directly to clean LLD entities, services, policies, and extension seams.
+class PayPalPayment implements PaymentProcessor {
+    public void pay(double amount) {
+        System.out.println("Charging using PayPal");
+    }
+}
+```
 
-Core Theory
-OOP is the foundation of every LLD answer
-In LLD, you are not just listing classes. You are assigning responsibilities. A good class owns the state it can protect, exposes behavior that matches the domain, and depends on contracts where behavior may vary.
+### With an abstract class
+- Abstract classes are useful when some classes share same behaviours, but differ in implementation for some of them
+```java
+abstract class Animal{
+    void eat(){
+        System.out.println("Animal Eats");
+    }
 
-A useful interview loop is:
+    abstract void makeSound();
+}
 
-Find domain nouns and verbs.
-Group state with the behavior that changes or validates it.
-Hide fields unless callers truly need them.
-Create interfaces or abstract bases only when you have more than one behavior or a clear future variation.
-Prefer composition for ownership and collaboration; use inheritance only for true subtype identity.
-Encapsulation means protecting invariants
-Encapsulation is bundling data with the methods that keep it valid. The point is not merely making fields private; the point is preventing callers from creating impossible states.
+class Dog extends Animal{
+    @Override
+    void makeSound(){
+        System.out.println("Woof!");
+    }
+}
 
-In an LLD answer, a ParkingSpot should decide whether it can accept a vehicle. A BankAccount should decide whether a withdrawal is valid. A Cart should decide how quantities change. If a controller directly mutates fields, your invariants are scattered and hard to defend.
+class Dog extends Animal{
+    @Override
+    void makeSound(){
+        System.out.println("Meow!");
+    }
+}
 
+```
+
+## A public API on a concrete class
+
+```java
 public final class BankAccount {
     private final String accountId;
     private long balanceInCents;
@@ -72,27 +111,278 @@ public final class BankAccount {
         balanceInCents -= amountInCents;
     }
 }
-Abstraction means exposing the behavior callers need
-Abstraction hides how something is done and keeps what callers depend on small. In Java, you usually express abstraction with an interface, an abstract class, or a public API on a concrete class.
+```
+
+| Feature | Interface | Abstract class | Concrete class |
+|---|---|---|---|
+| Can have instance variables? | No | Yes | Yes |
+| Can have constants? | Yes (`public static final`) | Yes | Yes |
+| Can have constructors? | No | Yes | Yes |
+| Can have abstract methods? | Yes | Yes | No |
+| Can have implemented methods? | Yes (`default`, `static`, `private`) | Yes | Yes |
+| Can have static methods? | Yes | Yes | Yes |
+| Can have private methods? | Yes (Java 9+) | Yes | Yes |
+| Can have default methods? | Yes | No (not as a Java keyword) | No (not as a Java keyword) |
+| Can create objects directly? | No | No | Yes |
+| Can extend another class? | No | Yes, one class | Yes, one class |
+| Can extend interfaces? | Yes, multiple interfaces | No | No |
+| Can implement interfaces? | No (can extend other interfaces) | Yes | Yes |
+| Multiple inheritance? | A class can implement multiple interfaces | A class can extend only one class | A class can extend only one class |
+
+## 1. Can have instance variables?
+Instance variables belong to individual objects. Each object can have its own values.
+
+Interface: NO
+```java
+interface AnimalInterface {
+    // ❌ Not allowed: instance variables
+    // String name;
+}
+```
+
+Abstract class: YES
+```java
+abstract class Animal {
+    String name;
+    int age;
+}
+```
+
+Concrete class: YES
+```java
+class Dog {
+    String name;
+    int age;
+}
+```
+
+```java
+Example:
+Dog dog1 = new Dog();
+dog1.name = "Tommy";
+
+Dog dog2 = new Dog();
+dog2.name = "Bruno";
+
+Each Dog object has its own name and age.
+```
+
+# 2. Can have constants?
+A constant is a variable whose value cannot be reassigned.
+
+Interface: YES
+```java
+interface AnimalInterface {
+    int MAX_AGE = 100;
+
+    // Automatically:
+    // public static final int MAX_AGE = 100;
+}
+```
+
+
+Abstract class: YES
+```java
+abstract class Animal {
+    final int MAX_AGE = 100;
+}
+```
+
+Concrete class: YES
+```java
+class Dog {
+    final int MAX_AGE = 100;
+}
+```
+
+
+Usage:
+```java
+System.out.println(AnimalInterface.MAX_AGE);
+
+// ❌ Not allowed
+// AnimalInterface.MAX_AGE = 200;
+```
+- Remember: Interface constants are always public static final, whereas class constants can be instance-level or static, depending on how you declare them.
+
+## 3. Can have constructors?
+A constructor initializes an object when it is created.
+
+Interface: NO
+```java
+interface AnimalInterface {
+
+    // ❌ Not allowed
+    // AnimalInterface() {}
+}
+```
+
+Abstract class: YES
+```java
+abstract class Animal {
+
+    String name;
+
+    Animal(String name) {
+        this.name = name;
+    }
+}
+```
+
+
+Concrete class: YES
+```java
+class Dog {
+
+    String name;
+
+    Dog(String name) {
+        this.name = name;
+    }
+}
+```
+
+Usage:
+```java
+Dog dog = new Dog("Tommy");
+
+System.out.println(dog.name);
+
+
+Output:
+Tommy
+```
+
+- Remember: An abstract class constructor executes when a subclass object is created.
+
+## 4. Can have abstract methods?
+- An abstract method has no implementation. It only declares what a class must implement.
+
+Interface: YES
+```java
+interface AnimalInterface {
+    void makeSound();
+}
+```
+
+- Interface methods without implementations are implicitly public abstract.
+
+Abstract class: YES
+```java
+abstract class Animal {
+
+    abstract void makeSound();
+}
+```
+
+Concrete class: NO
+```java
+class Dog {
+
+    // ❌ Not allowed in a non-abstract class
+    // abstract void makeSound();
+}
+```
+
+- A concrete class must implement all inherited abstract methods.
+
+
+## 5. Can have implemented methods?
+- An implemented method contains actual executable code.
+
+Interface: YES
+```java
+interface AnimalInterface {
+
+    default void eat() {
+        System.out.println("Animal eats");
+    }
+
+    static void category() {
+        System.out.println("Living organism");
+    }
+
+    private void log() {
+        System.out.println("Logging");
+    }
+}
+```
+- Interfaces support default, static, and private methods with implementations.
+- protected allows subclasses in other packages to access the member, whereas default (package-private) does not(class or variable or method).
+
+Abstract class: YES
+```java
+abstract class Animal {
+
+    void eat() {
+        System.out.println("Animal eats");
+    }
+}
+```
+
+
+Concrete class: YES
+```java
+class Dog {
+
+    void eat() {
+        System.out.println("Dog eats");
+    }
+}
+```
+- The important distinction is that an abstract class can have both implemented and abstract methods.
+
+## 6. Can have static methods?
+- Static methods belong to the class or interface itself rather than an individual object.
+
+Interface: YES
+```java
+interface AnimalInterface {
+
+    static void category() {
+        System.out.println("Animal");
+    }
+}
+```
+
+Call it using the interface name:
+AnimalInterface.category();
+
+
+Abstract class: YES
+```java
+abstract class Animal {
+
+    static void category() {
+        System.out.println("Animal");
+    }
+}
+```
+
+Call it:
+Animal.category();
+
+
+Concrete class: YES
+```java
+class Dog {
+
+    static void category() {
+        System.out.println("Dog");
+    }
+}
+```
+
+Call it:
+Dog.category();
+
+
+- Important: Static interface methods are not inherited by implementing classes. Static class methods can be inherited, although they are hidden rather than overridden.
+
 
 The interview signal is restraint. Do not create an interface for every class by reflex. Create one when there are multiple implementations, when policy may change, or when a high-level class should not know a low-level detail.
 
-public interface PaymentMethod {
-    PaymentReceipt pay(Money amount);
-}
 
-public final class CreditCardPayment implements PaymentMethod {
-    @Override
-    public PaymentReceipt pay(Money amount) {
-        return new PaymentReceipt("card", amount);
-    }
-}
-
-public final class CheckoutService {
-    public PaymentReceipt checkout(Cart cart, PaymentMethod paymentMethod) {
-        return paymentMethod.pay(cart.total());
-    }
-}
 Inheritance models a true is-a relationship
 Inheritance lets a subtype reuse and specialize behavior from a parent. Use it when every child is safely substitutable anywhere the parent is expected. This is the is-a test.
 
@@ -480,13 +770,3 @@ Polymorphism: Overloading is compile-time convenience. Overriding is runtime ext
 Access modifiers: Private by default, public for stable behavior, package-private for internal helpers, protected only for deliberate subclass hooks.
 
 Interview framing: For every class, say what it owns, what invariant it protects, what contract it exposes, and what variation point it keeps open.
-
-References
-Book
-Effective Java — Joshua Bloch
-Book
-Head First Object-Oriented Analysis and Design — Brett McLaughlin, Gary Pollice, and David West
-Docs
-Oracle Java Tutorials: Object-Oriented Programming Concepts
-Book
-Design Patterns: Elements of Reusable Object-Oriented Software — Erich Gamma, Richard Helm, Ralph Johnson, and John Vlissides
