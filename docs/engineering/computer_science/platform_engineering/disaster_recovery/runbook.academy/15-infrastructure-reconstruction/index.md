@@ -12,5 +12,5 @@ This part is organized as a sequence of focused lessons. Add detailed notes, com
 - [Network device configuration recovery](<Network device configuration recovery.md>)
 - [Firewall and routing recovery](<Firewall and routing recovery.md>)
 - [DNS, DHCP and IPAM as recovery dependencies](<DNS, DHCP and IPAM as recovery dependencies.md>)
-- [Identity, secrets and PKI: the bootstrap problem](<./Identity, secrets and PKI: the bootstrap problem.md>)
+- [Identity, secrets and PKI: the bootstrap problem](<./identity-secrets-and-pki-the-bootstrap-problem.md>)
 

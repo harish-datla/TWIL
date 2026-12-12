@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Harish Kumar Datla | Software Developer
-description: Harish Kumar Datla's personal site: a public learning notebook, selected projects, and notes on AI, systems, and software design.
+description: "Harish Kumar Datla's personal site: a public learning notebook, selected projects, and notes on AI, systems, and software design."
 portfolio: true
 permalink: /
 ---

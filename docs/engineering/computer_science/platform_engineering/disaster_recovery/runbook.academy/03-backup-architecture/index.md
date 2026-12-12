@@ -6,10 +6,10 @@ This part is organized as a sequence of focused lessons. Add detailed notes, com
 
 ## Lessons
 - [3-2-1 read critically](<3-2-1 read critically.md>)
-- [Independence: media, failure domain, security domain, geography](<./Independence: media, failure domain, security domain, geography.md>)
+- [Independence: media, failure domain, security domain, geography](<./independence-media-failure-domain-security-domain-geography.md>)
 - [Full, differential, incremental and incremental-forever](<Full, differential, incremental and incremental-forever.md>)
 - [Restore dependency chains and the risk of chain length](<Restore dependency chains and the risk of chain length.md>)
 - [Retention schemes as patterns, not prescriptions](<Retention schemes as patterns, not prescriptions.md>)
-- [Deduplication and compression: the benefit and the bill](<./Deduplication and compression: the benefit and the bill.md>)
+- [Deduplication and compression: the benefit and the bill](<./deduplication-and-compression-the-benefit-and-the-bill.md>)
 - [Capacity planning for a recovery estate](<Capacity planning for a recovery estate.md>)
 
