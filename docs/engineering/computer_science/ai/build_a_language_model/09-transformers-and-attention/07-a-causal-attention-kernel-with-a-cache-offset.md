@@ -37,8 +37,8 @@ Sequence attention(const Sequence& queries, const Sequence& keys,
     return output;
 }
 int main() {
-    const Sequence queries{% raw %}{{{% endraw %}1,0},{0,1},{1,1}};
-    Sequence values{% raw %}{{{% endraw %}2,0},{0,3},{-1,1}};
+    const Sequence queries{ {1,0},{0,1},{1,1}};
+    Sequence values{ {2,0},{0,3},{-1,1}};
     const auto full = attention(queries,queries,values);
     assert(std::abs(full[0][0]-2.0) < 1e-12); // First token has one legal key.
     const auto cached = attention(Sequence{queries.back()},queries,values,2);

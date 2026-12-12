@@ -238,7 +238,7 @@ std::optional<World> load() {
 int main() {
     std::printf("crc32(\"123456789\") = %08X (expected CBF43926)\n",
                 crc32(reinterpret_cast<const std::uint8_t*>("123456789"), 9));
-    World world = {% raw %}{{{% endraw %}1, 0, 0, 100, 55, kNoTarget}, {2, 5, 3, 80, 60, 1}, {3, -4, 8, 250, 0, 1}};
+    World world = { {1, 0, 0, 100, 55, kNoTarget}, {2, 5, 3, 80, 60, 1}, {3, -4, 8, 250, 0, 1}};
     save(world);                                       // first save
     world[0].health = 70;                              // the player takes a hit
     save(world);                                       // second save; the first becomes save.bak
