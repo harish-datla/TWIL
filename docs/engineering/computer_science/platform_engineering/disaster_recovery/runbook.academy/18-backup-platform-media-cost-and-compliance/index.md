@@ -8,7 +8,7 @@ This part is organized as a sequence of focused lessons. Add detailed notes, com
 - [When the backup platform is the thing that failed](<When the backup platform is the thing that failed.md>)
 - [Rebuilding a backup catalogue](<Rebuilding a backup catalogue.md>)
 - [Backup network design and restore throughput](<Backup network design and restore throughput.md>)
-- [Tape: what it is still good at](<Tape: what it is still good at.md>)
+- [Tape: what it is still good at](<./Tape: what it is still good at.md>)
 - [Cloud archive tiers and the retrieval that breaks RTO](<Cloud archive tiers and the retrieval that breaks RTO.md>)
 - [Media lifecycle, bit rot and decommissioning](<Media lifecycle, bit rot and decommissioning.md>)
 - [Cost engineering for a recovery estate](<Cost engineering for a recovery estate.md>)

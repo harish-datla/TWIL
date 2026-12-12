@@ -6,7 +6,7 @@ This part is organized as a sequence of focused lessons. Add detailed notes, com
 
 ## Lessons
 - [Encryption in transit and at rest for backup data](<Encryption in transit and at rest for backup data.md>)
-- [The encryption paradox: the key that died with production](<The encryption paradox: the key that died with production.md>)
+- [The encryption paradox: the key that died with production](<./The encryption paradox: the key that died with production.md>)
 - [Key custody, escrow and split knowledge](<Key custody, escrow and split knowledge.md>)
 - [KMS and HSM dependencies inside a recovery path](<KMS and HSM dependencies inside a recovery path.md>)
 - [Rotating backup encryption without orphaning history](<Rotating backup encryption without orphaning history.md>)
