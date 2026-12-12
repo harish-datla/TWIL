@@ -69,7 +69,7 @@ double perplexity(const std::vector<double>& logProbabilities) {
     return std::exp(-total / logProbabilities.size()); // exp of the mean negative log-likelihood.
 }
 int main() {
-    const std::vector<Scored> data{{0.9, 1}, {0.8, 1}, {0.7, 0}, {0.6, 1}, {0.4, 0}, {0.3, 0}, {0.2, 1}, {0.1, 0}};
+    const std::vector<Scored> data{% raw %}{{{% endraw %}0.9, 1}, {0.8, 1}, {0.7, 0}, {0.6, 1}, {0.4, 0}, {0.3, 0}, {0.2, 1}, {0.1, 0}};
     const Metrics metrics = thresholdMetrics(data, 0.5); // Predicted positive: 0.9, 0.8, 0.7, 0.6 → TP 3, FP 1, FN 1, TN 3.
     assert(std::abs(metrics.precision - 0.75) < 1e-12 && std::abs(metrics.recall - 0.75) < 1e-12);
     assert(std::abs(metrics.f1 - 0.75) < 1e-12 && std::abs(metrics.accuracy - 0.75) < 1e-12);

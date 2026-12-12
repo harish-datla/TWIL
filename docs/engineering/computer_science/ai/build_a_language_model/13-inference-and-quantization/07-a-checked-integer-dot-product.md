@@ -18,7 +18,7 @@ Quantized quantize(const std::array<double,4>& values, double low, double high) 
     assert(std::isfinite(scale) && scale > 0);
     // Include zero exactly; its code is rounded with the same tie convention.
     const std::int32_t zero = static_cast<std::int32_t>(std::round(-low/scale));
-    Quantized result{{},scale,zero};
+    Quantized result{% raw %}{{{% endraw %}},scale,zero};
     for (int index = 0; index < 4; ++index) {
         assert(std::isfinite(values[index]));
         // Clip while still floating point so huge finite inputs cannot overflow an integer cast.

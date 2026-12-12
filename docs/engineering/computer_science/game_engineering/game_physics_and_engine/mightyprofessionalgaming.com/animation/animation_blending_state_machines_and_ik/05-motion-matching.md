@@ -147,7 +147,7 @@ int main() {
     int found = database.search(database.rows[known], cost);
     std::printf("row %d -> row %d, cost %.3f\n", known, found, cost);
 
-    const float wishes[][2] = {{1.4f, 0}, {4.0f, 0}, {1.4f, -60}, {3.0f, 30}, {0.0f, 0}};
+    const float wishes[][2] = {% raw %}{{{% endraw %}1.4f, 0}, {4.0f, 0}, {1.4f, -60}, {3.0f, 30}, {0.0f, 0}};
     for (const auto& wish : wishes) {
         int row = database.search(queryFor(wish[0], wish[1]), cost);
         std::printf("want %.1f m/s turning %+4.0f deg/s -> %-15s frame %3d, cost %.3f\n", wish[0], wish[1],

@@ -16,8 +16,8 @@ const std::vector<std::string> vocabulary{"the", "in", "on", "cat", "dog", "cow"
 int id(const std::string& word) { for (std::size_t index = 0; index < vocabulary.size(); ++index) if (vocabulary[index] == word) return int(index); return -1; }
 // Templated sentences: "the <subject> <verb> in|on the <place>", half farm, half traffic.
 std::vector<int> corpus(Rng& rng, int sentences) {
-    const std::vector<std::vector<std::string>> farm{{"cat", "dog", "cow", "sheep"}, {"eats", "sleeps"}, {"barn", "field"}};
-    const std::vector<std::vector<std::string>> traffic{{"car", "truck", "bus", "bike"}, {"drives", "stops"}, {"road", "garage"}};
+    const std::vector<std::vector<std::string>> farm{% raw %}{{{% endraw %}"cat", "dog", "cow", "sheep"}, {"eats", "sleeps"}, {"barn", "field"}};
+    const std::vector<std::vector<std::string>> traffic{% raw %}{{{% endraw %}"car", "truck", "bus", "bike"}, {"drives", "stops"}, {"road", "garage"}};
     std::vector<int> tokens;
     for (int sentence = 0; sentence < sentences; ++sentence) {
         const auto& topic = rng.next() < 0.5 ? farm : traffic;

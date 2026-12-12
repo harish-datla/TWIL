@@ -144,7 +144,7 @@ int main() {
     Handle rat = world.spawn({Kind::Goblin, "rat", {}});
     Handle bat = world.spawn({Kind::Goblin, "bat", {}});
     std::printf("rat in slot %u, bat in slot %u\n", rat.index, bat.index);
-    std::printf("old goblin handle {%u, %u} resolves to %s\n", goblin.index,
+    std::printf("old goblin handle {% raw %}{%u, %u}{% endraw %} resolves to %s\n", goblin.index,
                 goblin.generation, world.resolve(goblin) ? "an object" : "null");
 }
 
