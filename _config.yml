@@ -1,3 +1,8 @@
+title: TWIL Notes
+description: Technical field notes written in Markdown.
+url: https://harish-datla.github.io
+baseurl: /TWIL
+highlighter: rouge
 markdown: kramdown
 kramdown:
   math_engine: mathjax

@@ -1,0 +1,10 @@
+{% assign topic_prefix = page.topic_path | append: "/" %}
+{% assign topic_notes = site.pages | where_exp: "note", "note.ext == '.md'" | where_exp: "note", "note.path contains topic_prefix" | sort: "path" %}
+<p class="topic-index-count">{{ topic_notes.size }} Markdown notes in this topic</p>
+<ul class="topic-index-list">
+{% for note in topic_notes %}
+  {% assign note_label = note.title | default: note.name | remove: ".md" | replace: "_", " " | replace: "-", " " %}
+  {% assign note_location = note.path | remove_first: topic_prefix | remove: ".md" | replace: "/", " / " %}
+  <li><a href="{{ note.url | relative_url }}">{{ note_label }}</a><span>{{ note_location }}</span></li>
+{% endfor %}
+</ul>

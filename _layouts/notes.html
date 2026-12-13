@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#faf9f5">
+    <title>TWIL · {{ page.title | default: "Technical Notes" }}</title>
+    <meta name="description" content="Markdown field notes on computer science, engineering, mathematics, physics, and product design.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/notes.css' | relative_url }}">
+    <script>
+      window.MathJax = {
+        tex: { inlineMath: [['$', '$'], ['\(', '\)']] },
+        options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+      };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to notes</a>
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="site-brand" href="{{ '/' | relative_url }}" aria-label="TWIL Notes home">
+          <span class="brand-mark">TWIL</span>
+          <span class="brand-caption">technical field notes</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="{{ '/' | relative_url }}">Notes index</a>
+          <a href="{{ '/' | relative_url }}#browse">Browse topics</a>
+          <a href="https://github.com/harish-datla/TWIL">Markdown source</a>
+        </nav>
+      </div>
+    </header>
+    <main class="notes-page" id="main">
+      <article class="notes-paper">
+        <div class="paper-topline"><span>PERSONAL KNOWLEDGE NOTES</span><span aria-hidden="true">✳</span></div>
+        <div class="notes-content">{{ content }}</div>
+        <div class="paper-footer">Keep learning · keep notes</div>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <span>TWIL · written in Markdown</span>
+      <a href="{{ '/' | relative_url }}">Back to the notes index ↑</a>
+    </footer>
+  </body>
+</html>
