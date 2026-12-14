@@ -8,6 +8,8 @@ permalink: /
 
 This is my personal knowledge base: notes I write while learning computer science, engineering, mathematics, physics, and product design. The source stays in Markdown; the site turns it into readable pages.
 
+{% include latest-twil.html %}
+
 <span id="browse"></span>
 
 ## Browse by topic

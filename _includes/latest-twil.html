@@ -1,0 +1,13 @@
+{% assign twil_posts = site.posts | where: "section", "twil" | sort: "date" | reverse %}
+{% assign latest_twil = twil_posts | first %}
+{% if latest_twil %}
+<aside class="twil-feature" aria-label="Latest weekly TWIL">
+  <p class="twil-eyebrow">WEEKLY TWIL <span>·</span> {{ latest_twil.week_label }}</p>
+  <h2><a href="{{ latest_twil.url | relative_url }}">{{ latest_twil.title }}</a></h2>
+  <p>{{ latest_twil.summary }}</p>
+  <div class="twil-actions">
+    <a href="{{ latest_twil.url | relative_url }}">Read this week’s notes <span aria-hidden="true">↗</span></a>
+    <a href="{{ '/twil/' | relative_url }}">Browse the archive <span aria-hidden="true">→</span></a>
+  </div>
+</aside>
+{% endif %}

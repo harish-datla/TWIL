@@ -1,0 +1,38 @@
+{% assign twil_posts = site.posts | where: "section", "twil" %}
+{% assign archive_years = twil_posts | group_by_exp: "post", "post.date | date: '%Y'" | sort: "name" | reverse %}
+{% assign latest_twil = twil_posts | sort: "date" | last %}
+{% assign latest_year = latest_twil.date | date: "%Y" %}
+{% assign latest_month = latest_twil.date | date: "%m" %}
+{% if archive_years.size > 0 %}
+<section class="twil-archive" aria-labelledby="twil-archive-title">
+  <h2 id="twil-archive-title">Browse the archive</h2>
+  <p class="archive-hint">Open a year, then a month, then choose a weekly entry.</p>
+  <div class="archive-tree">
+    {% for year_group in archive_years %}
+      {% assign archive_months = year_group.items | group_by_exp: "post", "post.date | date: '%m'" | sort: "name" | reverse %}
+      <details class="archive-year"{% if year_group.name == latest_year %} open{% endif %}>
+        <summary><span>{{ year_group.name }}</span><small>{{ year_group.items.size }} week{% if year_group.items.size != 1 %}s{% endif %}</small></summary>
+        <div class="archive-year-content">
+          {% for month_group in archive_months %}
+            {% assign month_latest = month_group.items | first %}
+            <details class="archive-month"{% if year_group.name == latest_year and month_group.name == latest_month %} open{% endif %}>
+              <summary><span>{{ month_latest.date | date: "%B" }}</span><small>{{ month_group.items.size }} week{% if month_group.items.size != 1 %}s{% endif %}</small></summary>
+              {% assign weeks = month_group.items | sort: "date" | reverse %}
+              <ul class="archive-week-list">
+                {% for week in weeks %}
+                  <li>
+                    <a href="{{ week.url | relative_url }}">{{ week.week_label | default: week.title }}</a>
+                    <span>{{ week.date | date: "%b %-d, %Y" }}</span>
+                  </li>
+                {% endfor %}
+              </ul>
+            </details>
+          {% endfor %}
+        </div>
+      </details>
+    {% endfor %}
+  </div>
+</section>
+{% else %}
+<p>The first weekly entry will appear here.</p>
+{% endif %}

@@ -139,3 +139,68 @@ a:hover { color: #9b6c12; }
   .topic-index-list li span { text-align: left; }
   .site-footer { width: calc(100% - 28px); flex-direction: column; }
 }
+
+
+.twil-feature {
+  margin: 28px 0 38px;
+  padding: 22px 24px;
+  border: 1px solid #e3d8b7;
+  border-left: 5px solid var(--accent);
+  border-radius: 6px;
+  background: #fbf8ee;
+}
+.twil-eyebrow, .archive-hint {
+  color: var(--muted);
+  font: 10px/1.6 "Space Mono", monospace;
+  letter-spacing: .09em;
+}
+.twil-eyebrow span { color: #b58e32; }
+.twil-feature h2 { margin: 8px 0; border: 0; padding: 0; font-size: clamp(1.6rem, 4vw, 2.2rem); }
+.twil-feature h2 a { color: var(--ink); text-decoration: none; }
+.twil-feature h2 a:hover { text-decoration: underline; }
+.twil-feature p:not(.twil-eyebrow) { margin: 8px 0 14px; }
+.twil-actions { display: flex; gap: 20px; flex-wrap: wrap; font: 11px/1.6 "Space Mono", monospace; }
+.twil-archive { margin-top: 38px; }
+.twil-archive > h2 { margin-top: 0; }
+.archive-hint { letter-spacing: .02em; }
+.archive-tree { margin: 18px 0; border-top: 1px solid var(--line); }
+.archive-year, .archive-month { border-bottom: 1px solid var(--line); }
+.archive-year summary, .archive-month summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 8px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  font: 13px/1.5 "Space Mono", monospace;
+}
+.archive-year summary::-webkit-details-marker, .archive-month summary::-webkit-details-marker { display: none; }
+.archive-year summary::before, .archive-month summary::before {
+  width: 1em;
+  color: #9a7727;
+  content: "+";
+}
+.archive-year[open] > summary::before, .archive-month[open] > summary::before { content: "−"; }
+.archive-year summary small, .archive-month summary small {
+  margin-left: auto;
+  color: var(--muted);
+  font: 10px/1.4 "Space Mono", monospace;
+}
+.archive-year-content { margin-left: 18px; border-left: 1px solid var(--line); }
+.archive-month summary { padding-top: 10px; padding-bottom: 10px; font-size: 12px; }
+.archive-week-list { list-style: none; margin: 0 0 12px 18px; padding: 0; }
+.archive-week-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 8px 12px;
+  border-top: 1px dashed #e6dfd0;
+}
+.archive-week-list li::marker { content: ""; }
+.archive-week-list li span { color: var(--muted); font: 10px/1.4 "Space Mono", monospace; }
+@media (max-width: 680px) {
+  .twil-feature { padding: 17px; }
+  .archive-week-list li { align-items: flex-start; flex-direction: column; gap: 3px; }
+}
