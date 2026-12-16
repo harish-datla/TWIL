@@ -5,13 +5,13 @@
 This part is organized as a sequence of focused lessons. Add detailed notes, commands, diagrams, and recovery evidence to the lesson pages as the section develops.
 
 ## Lessons
-- [When the backup platform is the thing that failed](<When the backup platform is the thing that failed.md>)
-- [Rebuilding a backup catalogue](<Rebuilding a backup catalogue.md>)
-- [Backup network design and restore throughput](<Backup network design and restore throughput.md>)
-- [Tape: what it is still good at](<./tape-what-it-is-still-good-at.md>)
-- [Cloud archive tiers and the retrieval that breaks RTO](<Cloud archive tiers and the retrieval that breaks RTO.md>)
-- [Media lifecycle, bit rot and decommissioning](<Media lifecycle, bit rot and decommissioning.md>)
-- [Cost engineering for a recovery estate](<Cost engineering for a recovery estate.md>)
-- [Retention, legal hold and data sovereignty](<Retention, legal hold and data sovereignty.md>)
-- [A defensible reference architecture](<A defensible reference architecture.md>)
+- ](<01_when_the_backup_platform_is_the_thing_that_failed.md>)
+- ](<02_rebuilding_a_backup_catalogue.md>)
+- ](<03_backup_network_design_and_restore_throughput.md>)
+- ](<./04_tape_what_it_is_still_good_at.md>)
+- ](<05_cloud_archive_tiers_and_the_retrieval_that_breaks_rto.md>)
+- ](<06_media_lifecycle_bit_rot_and_decommissioning.md>)
+- ](<07_cost_engineering_for_a_recovery_estate.md>)
+- ](<08_retention_legal_hold_and_data_sovereignty.md>)
+- ](<09_a_defensible_reference_architecture.md>)
 

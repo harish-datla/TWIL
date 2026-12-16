@@ -5,11 +5,11 @@
 This part is organized as a sequence of focused lessons. Add detailed notes, commands, diagrams, and recovery evidence to the lesson pages as the section develops.
 
 ## Lessons
-- [The repository model: chunks, indexes and snapshots](<./the-repository-model-chunks-indexes-and-snapshots.md>)
-- [restic in production: backup, retention and prune](<./restic-in-production-backup-retention-and-prune.md>)
-- [BorgBackup: a different set of trade-offs](<./borgbackup-a-different-set-of-trade-offs.md>)
-- [Repository integrity: what each level of check proves](<./repository-integrity-what-each-level-of-check-proves.md>)
-- [Repository corruption and the partial restore](<Repository corruption and the partial restore.md>)
-- [Losing the catalogue: metadata recovery](<./losing-the-catalogue-metadata-recovery.md>)
-- [Choosing a backup tool honestly](<Choosing a backup tool honestly.md>)
+- ](<./01_the_repository_model_chunks_indexes_and_snapshots.md>)
+- ](<./02_restic_in_production_backup_retention_and_prune.md>)
+- ](<./03_borgbackup_a_different_set_of_trade-offs.md>)
+- ](<./04_repository_integrity_what_each_level_of_check_proves.md>)
+- ](<05_repository_corruption_and_the_partial_restore.md>)
+- ](<./06_losing_the_catalogue_metadata_recovery.md>)
+- ](<07_choosing_a_backup_tool_honestly.md>)
 

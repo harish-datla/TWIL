@@ -23,6 +23,7 @@ What you'll be able to do by the end
 
 ## Sections
 
+- [Introduction](00-introduction.md)
 - [Why Bits](01-why-bits.md)
 - [Binary and Two's Complement](02-binary-and-twos-complement.md)
 - [Left and Right Shifts](03-left-and-right-shifts.md)

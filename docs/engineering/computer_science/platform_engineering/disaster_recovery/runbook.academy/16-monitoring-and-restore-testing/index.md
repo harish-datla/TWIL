@@ -5,12 +5,12 @@
 This part is organized as a sequence of focused lessons. Add detailed notes, commands, diagrams, and recovery evidence to the lesson pages as the section develops.
 
 ## Lessons
-- [Monitoring the backup estate: the signals that matter](<./monitoring-the-backup-estate-the-signals-that-matter.md>)
-- [Restore-point age, not job success](<Restore-point age, not job success.md>)
-- [Alerting on recovery capability](<Alerting on recovery capability.md>)
-- [Automated restore verification](<Automated restore verification.md>)
-- [Recovery testing: a maturity progression](<./recovery-testing-a-maturity-progression.md>)
-- [Restoring onto clean infrastructure to expose hidden dependencies](<Restoring onto clean infrastructure to expose hidden dependencies.md>)
-- [Business-level validation](<Business-level validation.md>)
-- [A failed restore is a production incident](<A failed restore is a production incident.md>)
+- ](<./01_monitoring_the_backup_estate_the_signals_that_matter.md>)
+- ](<02_restore-point_age_not_job_success.md>)
+- ](<03_alerting_on_recovery_capability.md>)
+- ](<04_automated_restore_verification.md>)
+- ](<./05_recovery_testing_a_maturity_progression.md>)
+- ](<06_restoring_onto_clean_infrastructure_to_expose_hidden_dependencies.md>)
+- ](<07_business-level_validation.md>)
+- ](<08_a_failed_restore_is_a_production_incident.md>)
 

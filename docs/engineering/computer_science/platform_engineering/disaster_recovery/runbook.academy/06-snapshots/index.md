@@ -5,11 +5,11 @@
 This part is organized as a sequence of focused lessons. Add detailed notes, commands, diagrams, and recovery evidence to the lesson pages as the section develops.
 
 ## Lessons
-- [Copy-on-write: the mechanism under every snapshot](<./copy-on-write-the-mechanism-under-every-snapshot.md>)
-- [LVM snapshots: sizing, growth and invalidation](<./lvm-snapshots-sizing-growth-and-invalidation.md>)
-- [Btrfs subvolumes and snapshots](<Btrfs subvolumes and snapshots.md>)
-- [ZFS snapshots, clones and space accounting](<ZFS snapshots, clones and space accounting.md>)
-- [Replication with send/receive: when a snapshot becomes a copy](<./replication-with-send-receive-when-a-snapshot-becomes-a-copy.md>)
-- [The snapshot test: why hourly snapshots may protect nothing](<./the-snapshot-test-why-hourly-snapshots-may-protect-nothing.md>)
-- [Rollback: the operation that destroys newer data](<./rollback-the-operation-that-destroys-newer-data.md>)
+- ](<./01_copy-on-write_the_mechanism_under_every_snapshot.md>)
+- ](<./02_lvm_snapshots_sizing_growth_and_invalidation.md>)
+- ](<03_btrfs_subvolumes_and_snapshots.md>)
+- ](<04_zfs_snapshots_clones_and_space_accounting.md>)
+- ](<./05_replication_with_send_receive_when_a_snapshot_becomes_a_copy.md>)
+- ](<./06_the_snapshot_test_why_hourly_snapshots_may_protect_nothing.md>)
+- ](<./07_rollback_the_operation_that_destroys_newer_data.md>)
 

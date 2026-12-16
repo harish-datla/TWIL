@@ -1,0 +1,7 @@
+# 6.1 Overview and Motivation
+
+_Section 6.1 · page 325._
+
+## Notes
+
+_Add your notes, examples, and code snippets for this topic here._

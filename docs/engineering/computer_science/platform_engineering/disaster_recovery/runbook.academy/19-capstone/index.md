@@ -5,5 +5,5 @@
 This part is organized as a sequence of focused lessons. Add detailed notes, commands, diagrams, and recovery evidence to the lesson pages as the section develops.
 
 ## Lessons
-- [Capstone — design, build and defend a production recovery estate](<Capstone — design, build and defend a production recovery estate.md>)
+- ](<01_capstone_design_build_and_defend_a_production_recovery_estate.md>)
 

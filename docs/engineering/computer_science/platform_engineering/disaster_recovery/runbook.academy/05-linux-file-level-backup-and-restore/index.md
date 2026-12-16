@@ -5,10 +5,10 @@
 This part is organized as a sequence of focused lessons. Add detailed notes, commands, diagrams, and recovery evidence to the lesson pages as the section develops.
 
 ## Lessons
-- [What actually has to be backed up on a Linux host](<What actually has to be backed up on a Linux host.md>)
-- [rsync: what it is, and what it is not](<./rsync-what-it-is-and-what-it-is-not.md>)
-- [Mirror propagation: deletion, corruption and ransomware](<./mirror-propagation-deletion-corruption-and-ransomware.md>)
-- [Archive semantics: permissions, ACLs, xattrs, sparse files and hard links](<./archive-semantics-permissions-acls-xattrs-sparse-files-and-hard-links.md>)
-- [Restoring a single file under pressure](<Restoring a single file under pressure.md>)
-- [Restoring a complete service onto a clean host](<Restoring a complete service onto a clean host.md>)
+- ](<01_what_actually_has_to_be_backed_up_on_a_linux_host.md>)
+- ](<./02_rsync_what_it_is_and_what_it_is_not.md>)
+- ](<./03_mirror_propagation_deletion_corruption_and_ransomware.md>)
+- ](<./04_archive_semantics_permissions_acls_xattrs_sparse_files_and_hard_links.md>)
+- ](<05_restoring_a_single_file_under_pressure.md>)
+- ](<06_restoring_a_complete_service_onto_a_clean_host.md>)
 
