@@ -1,0 +1,30 @@
+# 76 Fluid mechanics
+
+Source: [Math Landscapes topic page](https://www.mathlandscapes.com/pages/topics/76-fluid-mechanics)
+Index: [all topics and subtopics](https://www.mathlandscapes.com/pages/glossary)
+
+## Subtopics
+
+- [76Axx Foundations and constitutive equations](./subtopics/76axx-foundations-and-constitutive-equations/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76axx-foundations-and-constitutive-equations)
+- [76Bxx Incompressible inviscid fluids](./subtopics/76bxx-incompressible-inviscid-fluids/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76bxx-incompressible-inviscid-fluids)
+- [76Cxx Incompressible viscous fluids](./subtopics/76cxx-incompressible-viscous-fluids/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76cxx-incompressible-viscous-fluids)
+- [76Dxx Navier-Stokes equations and related flows](./subtopics/76dxx-navier-stokes-equations-and-related-flows/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76dxx-navier-stokes-equations-and-related-flows)
+- [76Exx Hydrodynamic stability](./subtopics/76exx-hydrodynamic-stability/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76exx-hydrodynamic-stability)
+- [76Fxx Turbulence](./subtopics/76fxx-turbulence/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76fxx-turbulence)
+- [76Gxx Rotating fluids and geophysical flows](./subtopics/76gxx-rotating-fluids-and-geophysical-flows/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76gxx-rotating-fluids-and-geophysical-flows)
+- [76Hxx Magnetohydrodynamics](./subtopics/76hxx-magnetohydrodynamics/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76hxx-magnetohydrodynamics)
+- [76Jxx Boundary layers and wall-bounded flows](./subtopics/76jxx-boundary-layers-and-wall-bounded-flows/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76jxx-boundary-layers-and-wall-bounded-flows)
+- [76Kxx Transition and wave phenomena](./subtopics/76kxx-transition-and-wave-phenomena/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76kxx-transition-and-wave-phenomena)
+- [76Lxx Aerodynamics and gas dynamics](./subtopics/76lxx-aerodynamics-and-gas-dynamics/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76lxx-aerodynamics-and-gas-dynamics)
+- [76Mxx Basic methods and computational fluid mechanics](./subtopics/76mxx-basic-methods-and-computational-fluid-mechanics/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76mxx-basic-methods-and-computational-fluid-mechanics)
+- [76Nxx Compressible and transonic/supersonic/hypersonic flows](./subtopics/76nxx-compressible-and-transonic-supersonic-hypersonic-flows/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76nxx-compressible-and-transonic-supersonic-hypersonic-flows)
+- [76Pxx Rarefied gas dynamics](./subtopics/76pxx-rarefied-gas-dynamics/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76pxx-rarefied-gas-dynamics)
+- [76Qxx Reactive and combustion flows](./subtopics/76qxx-reactive-and-combustion-flows/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76qxx-reactive-and-combustion-flows)
+- [76Rxx Interfacial and multiphase flows](./subtopics/76rxx-interfacial-and-multiphase-flows/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76rxx-interfacial-and-multiphase-flows)
+- [76Sxx Flows in porous media](./subtopics/76sxx-flows-in-porous-media/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76sxx-flows-in-porous-media)
+- [76Txx Biofluid and physiological flows](./subtopics/76txx-biofluid-and-physiological-flows/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76txx-biofluid-and-physiological-flows)
+- [76Uxx Granular and particulate flows](./subtopics/76uxx-granular-and-particulate-flows/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76uxx-granular-and-particulate-flows)
+- [76Vxx Shock waves and discontinuities](./subtopics/76vxx-shock-waves-and-discontinuities/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76vxx-shock-waves-and-discontinuities)
+- [76Wxx Jets and wakes](./subtopics/76wxx-jets-and-wakes/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76wxx-jets-and-wakes)
+- [76Yxx Environmental and industrial applications](./subtopics/76yxx-environmental-and-industrial-applications/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76yxx-environmental-and-industrial-applications)
+- [76Zxx Miscellaneous fluid mechanics topics](./subtopics/76zxx-miscellaneous-fluid-mechanics-topics/README.md) — [source](https://www.mathlandscapes.com/pages/subtopics/76zxx-miscellaneous-fluid-mechanics-topics)

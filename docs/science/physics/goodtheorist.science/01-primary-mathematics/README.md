@@ -1,0 +1,33 @@
+# Primary Mathematics
+
+Source: [Good Theorist Science topic page](https://www.goodtheorist.science/primarymathematics.html)
+
+## Subtopics
+
+- [Natural numbers](subtopics/natural-numbers/README.md)
+- [Integers](subtopics/integers/README.md)
+- [Rational numbers](subtopics/rational-numbers/README.md)
+- [Real numbers](subtopics/real-numbers/README.md)
+- [Complex numbers](subtopics/complex-numbers/README.md)
+- [Set theory and topology](subtopics/set-theory-and-topology/README.md)
+- [Algebraic equations](subtopics/algebraic-equations/README.md)
+- [Approximation techniques](subtopics/approximation-techniques/README.md)
+- [Series expansions and Taylor series](subtopics/series-expansions-and-taylor-series/README.md)
+- [Solving equations with complex numbers](subtopics/equations-with-complex-numbers/README.md)
+- [Trigonometry](subtopics/trigonometry/README.md)
+- [Infinitesimals](subtopics/infinitesimals/README.md)
+- [Differentiation](subtopics/differentiation/README.md)
+- [Integration](subtopics/integration/README.md)
+- [Differential equations](subtopics/differential-equations/README.md)
+- [Linear equations](subtopics/linear-equations/README.md)
+- [Fourier transformation](subtopics/fourier-transform/README.md)
+- [Use of complex numbers in Fourier analysis](subtopics/complex-numbers-in-fourier-analysis/README.md)
+- [Convergence of series](subtopics/convergence-of-series/README.md)
+- [Complex plane](subtopics/complex-plane/README.md)
+- [Cauchy theorems](subtopics/cauchy-theorems/README.md)
+- [Contour integration](subtopics/contour-integration/README.md)
+- [Gamma function](subtopics/gamma-function/README.md)
+- [Gaussian integrals](subtopics/gaussian-integrals/README.md)
+- [Probability theory](subtopics/probability-theory/README.md)
+- [Partial differential equations](subtopics/partial-differential-equations/README.md)
+- [Dirichlet and Neumann boundary conditions](subtopics/dirichlet-and-neumann-boundary-conditions/README.md)
